@@ -5,7 +5,7 @@
 > images using OpenCV and Streamlit.
 
 ## 🔗 Live Demo
-👉 [Click here to try it live!](ADD_YOUR_STREAMLIT_LINK_LATER)
+👉 [Click here to try it live!](https://face-anonymization-opencv-cwhdbshwqe3lqsskgwyef5.streamlit.app/)
 
 ![Demo](demo.png)
 
